@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Conference ticket generator</title>
+
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <main class="app">
+        <header class="app__header">
+          <img
+            class="app__logo"
+            src="./assets/images/logo-full.svg"
+            alt="Coding Conf"
+          />
+        </header>
+
+        <section class="form-view" aria-labelledby="form-title">
+          <h1 id="form-title" class="form-view__title">
+            Your Journey to Coding Conf 2025 Starts Here!
+          </h1>
+          <p class="form-view__subtitle">
+            Secure your spot at next year's biggest coding conference.
+          </p>
+
+          <form
+            class="ticket-form"
+            id="ticket-form"
+            action="#"
+            method="post"
+            novalidate
+          >
+            <div class="ticket-form__group">
+              <label class="ticket-form__label" for="avatar"
+                >Upload Avatar</label
+              >
+              <label class="upload-card" for="avatar">
+                <span class="upload-card__icon-wrap" aria-hidden="true">
+                  <img src="./assets/images/icon-upload.svg" alt="" />
+                </span>
+                <p class="upload-card__text">
+                  Drag and drop or click to upload
+                </p>
+                <input
+                  class="upload-card__input"
+                  id="avatar"
+                  name="avatar"
+                  type="file"
+                  accept=".jpg,.jpeg,.png"
+                />
+              </label>
+              <p class="ticket-form__hint">
+                <img
+                  class="ticket-form__hint-icon"
+                  src="./assets/images/icon-info.svg"
+                  alt=""
+                />
+                Upload your photo (JPG or PNG, max size: 500KB).
+              </p>
+            </div>
+
+            <div class="ticket-form__group">
+              <label class="ticket-form__label" for="full-name"
+                >Full Name</label
+              >
+              <input
+                class="ticket-form__input"
+                id="full-name"
+                name="full-name"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="ticket-form__group">
+              <label class="ticket-form__label" for="email"
+                >Email Address</label
+              >
+              <input
+                class="ticket-form__input"
+                id="email"
+                name="email"
+                type="email"
+                placeholder="example@email.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="ticket-form__group">
+              <label class="ticket-form__label" for="github"
+                >GitHub Username</label
+              >
+              <input
+                class="ticket-form__input"
+                id="github"
+                name="github"
+                type="text"
+                placeholder="@yourusername"
+                autocomplete="username"
+                required
+              />
+            </div>
+
+            <button class="ticket-form__submit" type="submit">
+              Generate My Ticket
+            </button>
+          </form>
+        </section>
+
+        <section class="ticket-view" aria-labelledby="ticket-title">
+          <h2 id="ticket-title" class="ticket-view__title">
+            Congrats,
+            <span class="ticket-view__accent" data-ticket-name-title
+              >Full Name</span
+            >! Your ticket is ready.
+          </h2>
+          <p class="ticket-view__subtitle">
+            We've emailed your ticket to
+            <span class="ticket-view__accent" data-ticket-email
+              >email@example.com</span
+            >
+            and will send updates in the run up to the event.
+          </p>
+
+          <article class="ticket" aria-label="Conference ticket">
+            <img
+              class="ticket__bg"
+              src="./assets/images/pattern-ticket.svg"
+              alt=""
+            />
+            <div class="ticket__main">
+              <div class="ticket__event">
+                <img
+                  class="ticket__logo-mark"
+                  src="./assets/images/logo-mark.svg"
+                  alt=""
+                />
+                <div>
+                  <p class="ticket__event-name">Coding Conf</p>
+                  <p class="ticket__event-date">Jan 31, 2025 / Austin, TX</p>
+                </div>
+              </div>
+
+              <div class="ticket__attendee">
+                <img
+                  class="ticket__avatar"
+                  src="./assets/images/image-avatar.jpg"
+                  alt="Attendee avatar"
+                  data-ticket-avatar
+                />
+                <div>
+                  <p class="ticket__name" data-ticket-name-card>Full Name</p>
+                  <p class="ticket__github">
+                    <img src="./assets/images/icon-github.svg" alt="" />
+                    <span data-ticket-github>@username</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+            <p class="ticket__serial" data-ticket-serial>#01609</p>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </footer>
+    <script type="module" src="./script/index.js"></script>
+  </body>
+</html>
